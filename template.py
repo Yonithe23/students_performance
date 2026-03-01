@@ -16,6 +16,10 @@ SOURCE_FILES = [
     f"src/{PROJECT_NAME}/entity/__init__.py",
     f"src/{PROJECT_NAME}/entity/config_entity.py",
     f"src/{PROJECT_NAME}/constants/__init__.py",
+    f"src/{PROJECT_NAME}/logger/__init__.py",
+    f"src/{PROJECT_NAME}/logger/logger.py",
+    f"src/{PROJECT_NAME}/exception/__init__.py",
+    f"src/{PROJECT_NAME}/exception/exception.py",
     "main.py",
     "app.py",
 ]
